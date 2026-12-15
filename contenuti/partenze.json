@@ -15,21 +15,5 @@
     "foto": "/foto/caricate/costarica-monteverde.jpg",
     "minimo": 3,
     "mostra_in_viaggio": false
-  },
-  {
-    "titolo": "prova",
-    "destinazione": "prova",
-    "tappe": "a, b, c",
-    "descrizione": "Prova descrizione",
-    "da": "Roma",
-    "dal": "2026-12-15",
-    "al": "2026-12-15",
-    "codice": "3597",
-    "tour_leader": true,
-    "timbro": "mare",
-    "colore": "#2b3caa",
-    "foto": "/foto/caricate/496239015-18505493467049178-155423750786612952-n.jpg",
-    "minimo": 3,
-    "mostra_in_viaggio": false
   }
 ]
