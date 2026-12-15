@@ -1,26 +1,5 @@
 [
   {
-    "titolo": "Finlandia Aurore Boreali Discovery",
-    "destinazione": "Finlandia",
-    "tappe": "Helsinki, Ivalo, Rovaniemi",
-    "da": "Roma",
-    "dal": "2026-12-13",
-    "al": "2026-12-20",
-    "codice": "3597",
-    "tour_leader": true,
-    "scheda": "https://www.viaggiavventurenelmondo.it/viaggi/9036",
-    "iscrizione": "https://www.viaggiavventurenelmondo.it/live/book#t=im4zd845h5v8j",
-    "colore": "#2b3caa",
-    "posti": null,
-    "iscritti": null,
-    "mostra_in_viaggio": false,
-    "foto": "/foto/caricate/finlandia-aurora.jpg",
-    "tabellone": "",
-    "minimo": 3,
-    "descrizione": "Un’avventura invernale fiabesca nel cuore della Lapponia, pensata per cacciare la magia delle aurore boreali tra foreste innevate e laghi ghiacciati, usando ciaspole e slitte trainate da husky.",
-    "timbro": "freddo"
-  },
-  {
     "titolo": "Costa Rica Discovery",
     "destinazione": "Costa Rica",
     "tappe": "",

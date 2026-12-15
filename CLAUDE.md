@@ -44,7 +44,7 @@ Questo file riassume il lavoro fatto in chat e dice cosa fare adesso, in che ord
 | CMS | Pages CMS ospitato (app.pagescms.org), Eugenio invitato come collaboratore via email |
 | Lavoro | Scrivere sempre "assistente di volo", mai il nome della compagnia aerea |
 | "Adesso sono in viaggio" | Solo se attivato nella singola partenza (`mostra_in_viaggio`). Lo decide Eugenio |
-| Tour leader | Lofoten 2024 e Marrakech 2025 fatti; Finlandia (dic 2026) e Costa Rica (gen 2027) in partenza. Codice tour leader 6836 |
+| Tour leader | Lofoten 2024 e Marrakech 2025 fatti; Costa Rica (gen 2027) in partenza (la Finlandia di dic 2026 è stata annullata). Codice tour leader 6836 |
 | Viaggi | «Di gruppo» (Avventure, sulla linea del tempo) separati da «In autonomia» (fila a parte, `mostra` decide quali si vedono). Dati e testi da Eugenio, 11/11/2026 |
 | Timbri | I tre loghi di Eugenio in `modello/timbri/` (freddo, natura, mare), solo sui viaggi da tour leader |
 | Mappa | Pronta ma spenta (`mostra_mappa: false` nel profilo) |
