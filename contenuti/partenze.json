@@ -2,22 +2,34 @@
   {
     "titolo": "Costa Rica Discovery",
     "destinazione": "Costa Rica",
-    "tappe": "",
+    "descrizione": "«Costa Rica, pura vida» è il motto di questo viaggio durante il quale si esploreranno parchi nazionali, vulcani attivi, ponti sospesi e spiagge oceaniche. Perfetto per chi ama natura e fauna selvagge.",
     "da": "Roma",
     "dal": "2027-01-08",
     "al": "2027-01-23",
     "codice": "0791",
     "tour_leader": true,
+    "timbro": "natura",
     "scheda": "https://www.viaggiavventurenelmondo.it/viaggi/9702",
     "iscrizione": "https://www.viaggiavventurenelmondo.it/live/book#t=ux7wes8d6fdwm",
     "colore": "#1d5a3c",
-    "posti": null,
-    "iscritti": null,
-    "mostra_in_viaggio": false,
     "foto": "/foto/caricate/costarica-monteverde.jpg",
-    "tabellone": "",
     "minimo": 3,
-    "timbro": "natura",
-    "descrizione": "«Costa Rica, pura vida» è il motto di questo viaggio durante il quale si esploreranno parchi nazionali, vulcani attivi, ponti sospesi e spiagge oceaniche. Perfetto per chi ama natura e fauna selvagge."
+    "mostra_in_viaggio": false
+  },
+  {
+    "titolo": "prova",
+    "destinazione": "prova",
+    "tappe": "a, b, c",
+    "descrizione": "Prova descrizione",
+    "da": "Roma",
+    "dal": "2026-12-15",
+    "al": "2026-12-15",
+    "codice": "3597",
+    "tour_leader": true,
+    "timbro": "mare",
+    "colore": "#2b3caa",
+    "foto": "/foto/caricate/496239015-18505493467049178-155423750786612952-n.jpg",
+    "minimo": 3,
+    "mostra_in_viaggio": false
   }
 ]
