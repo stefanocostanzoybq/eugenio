@@ -19,19 +19,18 @@
   {
     "titolo": "Filippine Tutto Mare Discovery",
     "destinazione": "Filippine",
-    "tappe": "Manila, Palawan, Cebu, Bohol",
+    "descrizione": "Diciassette giorni alla scoperta delle Filippine più autentiche, tra isole tropicali, spiagge bianchissime e acque turchesi. Dallo snorkeling tra i coralli e pesci tropicali, all’incontro con gli squali balena, passando per le lagune nascoste, fiumi sotterranei, foreste e paesaggi mozzafiato.",
     "da": "Roma",
     "dal": "2027-02-20",
     "al": "2027-03-08",
     "codice": "2263",
     "tour_leader": true,
+    "timbro": "mare",
     "scheda": "https://www.viaggiavventurenelmondo.it/viaggi/9610",
     "iscrizione": "https://www.viaggiavventurenelmondo.it/live/book#t=racleq8s3pece",
     "colore": "#1b4d6e",
     "foto": "/foto/caricate/filippine-el-nido.jpg",
     "minimo": 3,
-    "timbro": "mare",
-    "descrizione": "Diciassette giorni tra le isole: Palawan con Puerto Princesa, Port Barton ed El Nido, poi Cebu con il mare di Moalboal e infine Bohol. Spiagge bianche, barriere coralline e tanto snorkeling.",
     "mostra_in_viaggio": false
   }
 ]
